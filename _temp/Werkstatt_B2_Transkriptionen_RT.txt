@@ -1,22 +1,4 @@
-            
- Teil 1 
-Beispiel
-A: 	Dass Semesterferien automatisch viel Freizeit bedeuten, ist ein Mythos. Vor 10-20 Jahren war das viel­
-leicht noch so, aber spätestens seit der Umstellung auf das Bachelor-Master-System ist von den Ferien 
-nur noch wenig übriggeblieben.
-B: 	Die klassischen Semesterferien gibt es nicht mehr, deswegen heißt der Zeitraum am Ende des Se­
-mesters auch nicht mehr „Semesterferien“, sondern „vorlesungsfreie Zeit“. Es finden dann zwar keine 
-Uni-Veranstaltungen mehr statt, aber die Studenten haben trotzdem jede Menge zu tun: Es müssen 
-Klausuren geschrieben, Praktika absolviert, Abschlussarbeiten fertiggestellt und wichtige organisato-
-rische Aufgaben übernommen werden.
-HÖRTEXT 1
-A:  Seit der Erfindung des Zweirads im Jahre 1817 hat das Fahrrad als Fortbewegungsmittel eine rasante 
-Entwicklung hinter sich gebracht. Noch vor wenigen Jahrzehnten galt es als Verkehrsmittel für altmo­
-dische Menschen, die sich kein Auto leisten konnten. Mittlerweile gelten Radfahrer als fortschrittlich 
-und umweltbewusst, und junge Städter geben mehrere tausend Euro für ihr individualisiertes Fahrrad 
-aus. In der Stadt ist das Rad Experten zufolge für Distanzen bis zu fünf Kilometern das Verkehrsmittel 
-der Wahl, denn es gilt als Antwort auf aktuelle gesellschaftliche Herausforderungen wie Klimawandel, 
-Staus, Luftverschmutzung und Lärm.
+
 HÖRTEXT 2
 A: 	Ich studiere hier in Leipzig Politikwissenschaft im dritten Semester. Ich würde gerne Journalistin 
 werden, und der Beruf lässt sich auch gut mit meinem Politikinteresse verbinden. Die Vorbereitung an 
