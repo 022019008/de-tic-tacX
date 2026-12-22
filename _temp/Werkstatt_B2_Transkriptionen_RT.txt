@@ -1,12 +1,5 @@
 
-HÖRTEXT 2
-A: 	Ich studiere hier in Leipzig Politikwissenschaft im dritten Semester. Ich würde gerne Journalistin 
-werden, und der Beruf lässt sich auch gut mit meinem Politikinteresse verbinden. Die Vorbereitung an 
-meiner Schule war ausschlaggebend für meine Neigung zur Politik. Durch den Sozialkundeunterricht 
-ab Klasse 10 habe ich überhaupt erst angefangen, mich für Politik zu interessieren. Später habe ich bei 
-der Gestaltung unseres Schulblogs mitgemacht. Durch Praktika und die Unterstützung von Freunden 
-habe ich mich in meinem Berufswunsch bestätigt gefühlt. An der Uni Leipzig gefällt mir, dass ich mein 
-Studium selbst gestalten kann.
+
 HÖRTEXT 3
 A: 	Wer kennt das nicht: Nach der Arbeit noch schnell einkaufen, für die Familie ein leckeres Abendessen 
 zubereiten, dann zum Sport, und seine Freunde wollte man eigentlich auch treffen. Statt es sich auf 
