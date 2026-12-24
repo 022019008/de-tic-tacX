@@ -1,30 +1,4 @@
-
-HÖRTEXT 5
-
- Teil 2 	
-Moderatorin:	 Im Studio begrüße ich heute Doktor Elisa Brandes vom Bundesministerium für Bildung. Das 
-Thema unserer Sendung ist: „Warum machen Frauen in technischen Berufen so selten Karriere?“ 
-	
-Doktor Brandes, Sie fordern mehr Frauen in MINT-Berufen. Was genau ist denn ein 
-MINT-Beruf?
-Brandes:	
-MINT steht für Mathematik, Informatik, Naturwissenschaften und Technik.
-	
-Es handelt sich dabei um eine Vielzahl unterschiedlicher Berufe, die jedoch alle Eines 
-gemeinsam haben: Für die Ausübung sind überwiegend technische, mathematische oder 
-naturwissenschaftliche Kenntnisse oder Fertigkeiten notwendig.
-Moderatorin:	 Verstehe. Also eher das, was viele noch unter einem typischen Männerberuf verstehen.
-Brandes:	
-Tja, dieses Klischee hält sich hartnäckig und führt dazu, dass Berufsbilder wie diese kaum 
-Anziehungskraft auf junge Frauen haben. Noch immer verbinden sie Technikberufe mit 
-körperlich schwerer, schmutziger Arbeit, die wenig kommunikativ und schon gar nicht krea­
-tiv ist. Und sie haben nicht zuletzt Angst, die einzige Frau unter vielen Männern zu sein.
-Moderatorin:	 In Deutschland herrscht ein großer Mangel an Fachkräften aus dem technischen Bereich. 
-Ist das nicht auch ein Grund, junge Frauen für naturwissenschaftlich-technische Studien­
-gänge zu begeistern?
-Brandes:	
-Das Bildungsministerium setzt sich schon seit Jahren dafür ein, das Interesse von Mädchen 
-und jungen Frauen für die MINT-Fächer zu erhöhen. Da gibt es beispielsweise Angebote 
+Da gibt es beispielsweise Angebote 
 wie den Girls’ Day. Am sogenannten Mädchen-Zukunftstag können Schülerinnen ab Klasse 
 Fünf technische, handwerkliche und naturwissenschaftliche Berufe kennenlernen. Das 
 ermutigt viele Mädchen und junge Frauen, sich zu trauen und etwas Neues auszuprobieren.
